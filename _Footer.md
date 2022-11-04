@@ -1,1 +1,1 @@
-This Wiki is made by the Universe Team
+This Wiki is made by the Universe Team. At the moment we do not recommend you use this app as a daily use app.
